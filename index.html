@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Игры детства</title>
+    <title>моя практика</title>
     <link rel="stylesheet" href="style.css">
     <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 </head>
@@ -15,6 +15,7 @@
                 <li><button class="header__button" type="button" data-section="about">Главное</button></li>
                 <li><button class="header__button" type="button" data-section="calculator">Калькулятор</button></li>
                 <li><button class="header__button" type="button" data-section="tic-tac-toe">Крестики-нолики</button></li>
+                <li><button class= "header__button" type = "button" data-section = "project-details">Реализация проекта</button></li>
             </ul>
         </nav>
     </div>
@@ -22,7 +23,64 @@
 
 <main>
     <section class="about">
-        <p>Этот сайт я написал как доказательство того, что умею писать код. Хотя в нынешних реалиях так может каждый с Клодом, но всё же надеюсь, что меня позовут на собеседование.</p>
+        <p><section class="about">
+  <h2>Игры детства</h2>
+
+  <p>Я прошёл курсы, прочитал много книг, и каждый раз, когда садился за компьютер и открывал редактор кода, понимал, что не знаю, с чего начать. Я стал искать ответ в интернете и пришёл к тому, что его дают почти все: нужна практика. Очень многие советуют просто писать небольшие проекты, даже если приходится подглядывать и работать над одним и тем же очень долго. Люди учатся долго как раз поэтому: курс можно пройти за два-три дня, а потом неделями и месяцами закреплять его на практике, пока всё не уложится в голове.</p>
+
+  <p>Этот сайт я написал именно для этого: чтобы получить практику и чтобы в будущем у меня появилось первое портфолио. Я надеюсь, что он докажет и вам, и в первую очередь мне самому, что я могу довести свою идею до работающего результата.</p>
+
+  <h3>Как менялся проект</h3>
+
+  <p>Сначала сайт был очень простым: это был только калькулятор. Потом я решил написать ещё и крестики-нолики. Из-за того, что я тогда недостаточно хорошо знал VS Code, я писал их на том же сайте, где уже был калькулятор: мне было жалко его удалять, а как сделать отдельный сайт, я не знал. Так на одной странице оказались две игры, и это оказалось удачной ошибкой.</p>
+
+  <p>Потом я подумал: а почему бы не назвать сайт «Игры детства»? У меня есть идея собрать здесь много игр, но пока их две: калькулятор и крестики-нолики. Если в будущем появятся новые игры, приложения или другие мои проекты, я буду рассказывать о них во вкладке «Реализация проекта», как это уже сделано для калькулятора и крестиков-ноликов.</p>
+
+  <h3>О коде честно</h3>
+
+  <p>Это моя практика, и в коде это видно. Где-то он написан коряво, где-то неправильно, где-то его можно было написать короче, а где-то, наоборот, длиннее и понятнее, где-то я использовал не те слова, а синтаксис местами получился не очень красивым. Отчасти это от незнания: практики у меня было мало, и новые темы я изучал прямо по ходу работы. Проект много раз менялся, и были моменты, которые я понял уже после того, как написал, но решил оставить как есть, потому что всё работает.</p>
+
+  <p>Некоторые вещи я, наоборот, делал сложнее нарочно. Я переписывал одни и те же места по другой логике, чтобы закрепить тему: ради асинхронности я добавил бота в крестики-нолики, а когда узнал про массив токенов, переписал на него калькулятор. Я старался использовать в проекте всё, что успел изучить, и надеюсь, что в нём это тоже видно.</p>
+  <h3>Темы, которые я использовал в проекте</h3>
+<p>Ниже основные темы, которые затрагивались в моих проектах, от простых к более сложным.</p>
+
+<h4>HTML</h4>
+<ul>
+  <li>Базовая структура страницы, заголовки, абзацы, списки и кнопки</li>
+  <li>Семантические теги: header, nav, main, section</li>
+  <li>Классы и идентификаторы (id)</li>
+  <li>Атрибуты data-*, через которые HTML передаёт данные в JavaScript</li>
+  <li>Экранирование символов для вывода кода на странице (pre и code)</li>
+</ul>
+
+<h4>CSS</h4>
+<ul>
+  <li>Цвета, шрифты, отступы и рамки</li>
+  <li>Скругления и тени: border-radius, box-shadow</li>
+  <li>Псевдокласс :hover и плавные переходы (transition, transform)</li>
+  <li>Flexbox для выравнивания элементов</li>
+  <li>CSS Grid для сеток кнопок и игрового поля</li>
+  <li>Именование классов по БЭМ</li>
+  <li>Скрытие элементов через класс и переопределение стилей через общий класс на body (темы оформления)</li>
+</ul>
+
+<h4>JavaScript</h4>
+<ul>
+  <li>Переменные (let и const), строки, числа и условия</li>
+  <li>Циклы for и for of</li>
+  <li>Поиск элементов на странице: getElementById, querySelector, querySelectorAll</li>
+  <li>Обработчики событий (addEventListener) и работа с текстом элемента</li>
+  <li>Работа с классами элемента: classList.add, remove, toggle, contains</li>
+  <li>Функции, параметры и возврат значения (return)</li>
+  <li>Шаблонные строки</li>
+  <li>Массивы и методы: push, pop, includes, split, Array.from</li>
+  <li>Разбор строки на токены и порядок выполнения операций</li>
+  <li>Методы массивов some и every</li>
+  <li>Случайные числа: Math.random и Math.floor</li>
+  <li>Асинхронность: setTimeout</li>
+</ul>
+
+</section></p>
     </section>
 
     <section class="calculator hidden">
@@ -66,7 +124,301 @@
             <button class="tic-tac-toe__cell"type="button" data-cell-index="8"></button>
         </div>
     </section>
+    <section class="project-details hidden">
+  <h2>Реализация проекта</h2>
 
+  <div class="tabs">
+    <button type="button" class="tabs__button" data-tab="calculator__details">Калькулятор</button>
+    <button type="button" class="tabs__button" data-tab="tic-tac-toe__details">Крестики-нолики</button>
+  </div>
+
+  <div class="details__block hidden" data-content="calculator__details">
+    <h3>Калькулятор</h3>
+    <p>Калькулятор стал моим первым проектом. Когда я искал в интернете, с чего начать практику, мне чаще всего советовали именно его. Он понятный и при этом охватывает базу: структуру страницы, стили и логику на JavaScript.</p>
+
+<p>Начал я с интерфейса. Сначала я разобрался, какие кнопки вообще нужны: цифры от нуля до девяти, четыре арифметических оператора, точка, кнопка очистки и кнопка равно. Всего получилось семнадцать кнопок. Все они сделаны на HTML, вот их разметка:</p>
+
+<pre><code>&lt;button class="calculator__button" type="button" data-value="7"&gt;7&lt;/button&gt;
+&lt;button class="calculator__button" type="button" data-value="8"&gt;8&lt;/button&gt;
+&lt;button class="calculator__button" type="button" data-value="9"&gt;9&lt;/button&gt;
+&lt;button class="calculator__button" type="button" data-value="/"&gt;/&lt;/button&gt;
+&lt;button class="calculator__button" type="button" data-value="4"&gt;4&lt;/button&gt;
+&lt;button class="calculator__button" type="button" data-value="5"&gt;5&lt;/button&gt;
+&lt;button class="calculator__button" type="button" data-value="6"&gt;6&lt;/button&gt;
+&lt;button class="calculator__button" type="button" data-value="*"&gt;*&lt;/button&gt;
+&lt;button class="calculator__button" type="button" data-value="1"&gt;1&lt;/button&gt;
+&lt;button class="calculator__button" type="button" data-value="2"&gt;2&lt;/button&gt;
+&lt;button class="calculator__button" type="button" data-value="3"&gt;3&lt;/button&gt;
+&lt;button class="calculator__button" type="button" data-value="-"&gt;-&lt;/button&gt;
+&lt;button class="calculator__button" type="button" data-value="0"&gt;0&lt;/button&gt;
+&lt;button class="calculator__button" type="button" data-value="."&gt;.&lt;/button&gt;
+&lt;button class="calculator__button" type="button" id="clear"&gt;C&lt;/button&gt;
+&lt;button class="calculator__button" type="button" data-value="+"&gt;+&lt;/button&gt;
+&lt;button class="calculator__button calculator__button--equal" type="button" id="equal-button"&gt;=&lt;/button&gt;</code></pre>
+
+<p>Чтобы собрать кнопки в ровную сетку по четыре в ряд, я использовал CSS grid. Кнопка равно растянута на всю ширину ряда:</p>
+
+<pre><code>.calculator__buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  width: 300px;
+  margin: 0 auto;
+}
+
+.calculator__button--equal {
+  grid-column: span 4;
+  background-color: #6D2E46;
+  color: #FFF4E6;
+}</code></pre>
+<h4>Дисплей</h4>
+<p>К этому моменту у меня были кнопки, собранные в ровную сетку, но пользоваться ими было нельзя: программа не знала, что делать с нажатиями, а я не видел, что вообще набираю. Поэтому я начал с дисплея, то есть экрана, на котором отображается набранное выражение.</p>
+<p>В HTML дисплей — это обычный div с id, чтобы потом найти его из JavaScript. Сразу в нём стоит 0:</p>
+<pre><code>&lt;div class="calculator__display" id="display"&gt;0&lt;/div&gt;</code></pre>
+<p>В CSS я задал ему ту же ширину, что у сетки кнопок, выровнял текст по правому краю, как на настоящем калькуляторе, и сделал крупный шрифт:</p>
+<pre><code>.calculator__display {
+  background-color: #FFB88C;
+  padding: 20px;
+  margin: 20px auto;
+  width: 300px;
+  text-align: right;
+  font-size: 32px;
+  border-radius: 8px;
+}</code></pre>
+<p>В JavaScript я получил дисплей по id и собрал все кнопки, у которых есть атрибут data-value, то есть цифры, операторы и точку:</p>
+<pre><code>const display = document.getElementById("display");
+const buttons = document.querySelectorAll(".calculator__button[data-value]");</code></pre>
+
+<h4>Ввод цифр и начальный ноль</h4>
+<p>На каждую из этих кнопок я повесил обработчик клика, который дописывает значение кнопки на дисплей. Сразу вылезла проблема: на дисплее стоял 0, и после нажатия на 7 получалось 07. Я добавил проверку: если на дисплее только 0, то он заменяется нажатой кнопкой, а если нет, значение дописывается в конец.</p>
+<pre><code>for (const button of buttons) {
+  button.addEventListener("click", function () {
+    if (display.textContent === "0") {
+      display.textContent = button.dataset.value;
+    } else {
+      display.textContent += button.dataset.value;
+    }
+  });
+}</code></pre>
+
+<h4>Первая версия вычисления: split</h4>
+<p>Дальше нужно было научить калькулятор считать. Первый вариант я написал через метод split: он разрезает строку по заданному символу. Я брал выражение с дисплея, делил его по оператору на левую и правую части, превращал обе в числа и выполнял действие в зависимости от оператора. Вот как это выглядело для сложения:</p>
+<pre><code>const expression = display.textContent;
+
+if (expression.includes("+")) {
+  const parts = expression.split("+");
+  const left = parseFloat(parts[0]);
+  const right = parseFloat(parts[1]);
+  display.textContent = left + right;
+}</code></pre>
+<p>Для вычитания, умножения и деления код устроен точно так же, меняются только символ в split и действие над числами.</p>
+
+<h4>Проблема</h4>
+<p>Такой калькулятор считал простые выражения вроде 5 + 3 и выдавал 8. Но стоило написать что-то сложнее, например 2 + 4 * 3, он ломался. Я делил выражение по одному оператору на две части, поэтому всё, что шло дальше, уже не учитывалось: в одной части оставалось 4 * 3, которое не превращалось в число, и правильного ответа не получалось.</p>
+<p>Поэтому я удалил эту секцию и переписал вычисление на массив.</p>
+
+<h4>Второй вариант: массив токенов</h4>
+<p>Идея в том, чтобы не резать выражение на две части, а разобрать его целиком на отдельные элементы, токены: числа и операторы лежат в массиве по порядку. Выражение 2 + 4 * 3 превращается в массив [2, "+", 4, "*", 3].</p>
+<p>Чтобы его получить, я иду по строке символ за символом. Цифры и точку накапливаю в переменную currentNumber, а когда встречаю оператор, кладу накопленное число в массив, потом сам оператор и обнуляю переменную. После цикла добавляю последнее число:</p>
+<pre><code>const tokens = [];
+let currentNumber = "";
+
+for (const char of expression) {
+  if ((char &gt;= "0" &amp;&amp; char &lt;= "9") || char === ".") {
+    currentNumber += char;
+  } else if (char === "+" || char === "-" || char === "*" || char === "/") {
+    tokens.push(parseFloat(currentNumber));
+    tokens.push(char);
+    currentNumber = "";
+  }
+}
+tokens.push(parseFloat(currentNumber));</code></pre>
+<p>Дальше нужно соблюдать порядок действий: умножение и деление выполняются раньше сложения и вычитания. Поэтому я прохожу по массиву два раза.</p>
+<p>Первый проход: перекладываю элементы в новый массив result1, а когда встречаю умножение или деление, беру последнее число из result1 как левое, следующий элемент из tokens как правое, считаю и кладу результат обратно. Так [2, "+", 4, "*", 3] превращается в [2, "+", 12]:</p>
+<pre><code>const result1 = [];
+
+for (let i = 0; i &lt; tokens.length; i++) {
+  if (tokens[i] === "*" || tokens[i] === "/") {
+    const left = result1.pop();
+    const right = tokens[i + 1];
+    if (tokens[i] === "*") {
+      result1.push(left * right);
+    } else {
+      result1.push(left / right);
+    }
+    i++;
+  } else {
+    result1.push(tokens[i]);
+  }
+}</code></pre>
+<p>Второй проход: в result1 остались только сложение и вычитание, и я считаю их слева направо, начиная с первого числа:</p>
+<pre><code>let result = result1[0];
+
+for (let i = 1; i &lt; result1.length; i += 2) {
+  const operator = result1[i];
+  const next = result1[i + 1];
+  if (operator === "+") {
+    result += next;
+  } else {
+    result -= next;
+  }
+}</code></pre>
+<p>В итоге 2 + 4 * 3 сначала превращается в 2 + 12, а потом в 14, как и должно быть по правилам математики.</p>
+<h4>Баги</h4>
+<p>Когда передо мной лежал готовый калькулятор, я начал его проверять: пробовать разные выражения и смотреть, что получается. Оказалось, что в нём есть баги, которые стоит исправить. Некоторые я уже решил, а некоторые пока в работе.</p>
+
+<p><strong>Решённый баг: деление на ноль.</strong> Если разделить число на ноль, калькулятор выдавал бессмысленный результат. Поэтому я добавил проверку: если правое число равно нулю, вместо вычисления функция возвращает сообщение.</p>
+<pre><code>if (tokens[i] === "*") {
+  result1.push(left * right);
+} else {
+  if (right === 0) {
+    return "на ноль делить нельзя";
+  }
+  result1.push(left / right);
+}</code></pre>
+
+<p><strong>Баги в работе.</strong> Пока я нашёл три проблемы, которые ещё не исправил:</p>
+<ul>
+  <li>после результата нельзя продолжить считать с ним: если нажать, например, плюс, дисплей сбрасывается в ноль, и результат пропадает, хотя на настоящем калькуляторе с ним можно работать дальше;</li>
+  <li>выражение, которое начинается с минуса, например «-5 + 3», считается неверно, потому что перед первым оператором нет числа;</li>
+  <li>можно ввести два оператора или две точки подряд, например «5 ++ 3» или «1.2.3», и результат получится неверным.</li>
+</ul>
+</div>
+  <div class="details__block hidden" data-content="tic-tac-toe__details">
+    <h3>Крестики-нолики</h3>
+    <p>Крестики-нолики я начал писать уже после калькулятора. Многое в калькуляторе я тогда ещё не доделал, но по ходу работы над крестиками-ноликами узнавал новые методы, новые слова и новые приёмы, и поэтому, пока я писал CSS и логику игры, я параллельно возвращался и исправлял калькулятор.</p>
+
+<h4>Игровое поле</h4>
+<p>Поле состоит из девяти кнопок. У каждой есть атрибут data-cell-index с номером клетки от нуля до восьми, по нему потом удобно сверять выигрышные комбинации:</p>
+<pre><code>&lt;div class="tic-tac-toe__board"&gt;
+  &lt;button class="tic-tac-toe__cell" type="button" data-cell-index="0"&gt;&lt;/button&gt;
+  &lt;button class="tic-tac-toe__cell" type="button" data-cell-index="1"&gt;&lt;/button&gt;
+  &lt;button class="tic-tac-toe__cell" type="button" data-cell-index="2"&gt;&lt;/button&gt;
+  ...
+&lt;/div&gt;</code></pre>
+<p>Как и у калькулятора, сетку три на три я собрал на CSS Grid:</p>
+<pre><code>.tic-tac-toe__board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  gap: 10px;
+  width: 300px;
+  margin: 20px auto;
+}
+
+.tic-tac-toe__cell {
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 60px;
+}</code></pre>
+
+<h4>Ход игрока</h4>
+<p>Человек всегда ходит первым и всегда играет за крестики, так я задумал. Я собрал все клетки и завёл две переменные: currentPlayer, в которой лежит, чей сейчас ход, и isComputerTurn, которая нужна, чтобы игрок не мог кликать, пока ходит компьютер:</p>
+<pre><code>const cells = document.querySelectorAll(".tic-tac-toe__cell");
+let currentPlayer = "x";
+let isComputerTurn = false;</code></pre>
+<p>На каждую клетку я повесил обработчик клика. Если сейчас ход компьютера или клетка уже занята, клик игнорируется. Иначе в клетку записывается текущий символ:</p>
+<pre><code>for (const cell of cells) {
+  cell.addEventListener("click", function () {
+    if (isComputerTurn) return;
+    if (cell.textContent !== "") {
+      return;
+    }
+    cell.textContent = currentPlayer;
+    ...
+  });
+}</code></pre>
+
+<h4>Проверка победы</h4>
+<p>Выигрышных комбинаций в крестиках-ноликах всего восемь: три строки, три столбца и две диагонали. Я записал их в массив массивов, где каждая комбинация это три номера клеток. Функция checkWin принимает поле и игрока и проверяет, есть ли хоть одна комбинация, в которой все три клетки заняты этим игроком. Для этого я использовал два метода массивов: some, который спрашивает «есть ли хотя бы одна комбинация, для которой это верно», и every, который спрашивает «верно ли это для всех трёх клеток»:</p>
+<pre><code>function checkWin(board, player) {
+  const win__combinations = [
+    [0, 1, 2], [3, 4, 5], [6, 7, 8],
+    [0, 3, 6], [1, 4, 7], [2, 5, 8],
+    [0, 4, 8], [2, 4, 6]
+  ];
+  return win__combinations.some(pattern =&gt; {
+    return pattern.every(index =&gt; board[index] === player);
+  });
+}</code></pre>
+<p>После каждого хода я собираю текущее состояние поля в массив и передаю его в checkWin. Если победа найдена, показываю сообщение и очищаю поле:</p>
+<pre><code>const board = Array.from(cells, cell =&gt; cell.textContent);
+if (checkWin(board, currentPlayer)) {
+  alert(`win player ${currentPlayer}`);
+  for (const cell of cells) {
+    cell.textContent = "";
+  }
+  currentPlayer = "x";
+  return;
+}</code></pre>
+
+<h4>Ничья</h4>
+<p>Если победителя нет, нужно проверить, остались ли пустые клетки. Я предположил, что поле заполнено, и пробегаю по всем клеткам: как только нахожу хотя бы одну пустую, меняю предположение. Если пустых нет, это ничья:</p>
+<pre><code>let isDraw = true;
+for (const cell of cells) {
+  if (cell.textContent === "") {
+    isDraw = false;
+  }
+}
+if (isDraw) {
+  alert("ничья");
+  for (const cell of cells) {
+    cell.textContent = "";
+  }
+  currentPlayer = "x";
+  return;
+}</code></pre>
+
+<h4>Две версии игры</h4>
+<p>У крестиков-ноликов было две версии. Сначала я написал игру для двух людей: первый игрок ставит крестик, второй нолик, и так по очереди. В той версии не было флага isComputerTurn, он был просто не нужен: после хода одного человека сразу мог ходить второй.</p>
+<p>Потом я начал изучать асинхронность и решил добавить её в свои крестики-нолики для практики. Так в игре появился бот, который играет за нолики. Это самый простой вариант асинхронности: через setTimeout.</p>
+
+<h4>Асинхронность: setTimeout</h4>
+<p>Ход бота я обернул в setTimeout. Это функция, которая не останавливает программу, а откладывает выполнение кода: страница продолжает работать, а код хода бота выполнится позже, через 500 миллисекунд. Для меня это был первый практический шаг от синхронного кода, с которым я уже умел работать, к асинхронному.</p>
+<p>Из-за этой паузы появилась новая проблема: пока бот «думает», игрок может успеть нажать на клетку. Чтобы этого не случилось, я добавил флаг isComputerTurn. Он включается перед setTimeout и выключается только после хода бота, а обработчик клика сразу выходит, если флаг включён:</p>
+<pre><code>if (isComputerTurn) return;
+
+...
+
+isComputerTurn = true;
+setTimeout(function () {
+  // ход бота
+  isComputerTurn = false;
+}, 500);</code></pre>
+
+<h4>Ход компьютера</h4>
+<p>Если игра не закончилась, ход переходит к компьютеру: ставлю currentPlayer в "o" и включаю isComputerTurn. Внутри setTimeout я собираю номера всех пустых клеток в массив и выбираю из него случайный номер:</p>
+<pre><code>currentPlayer = "o";
+isComputerTurn = true;
+
+setTimeout(function () {
+  const emptyindexes = [];
+  for (let i = 0; i &lt; cells.length; i++) {
+    if (cells[i].textContent === "") {
+      emptyindexes.push(i);
+    }
+  }
+
+  const randomindex = emptyindexes[Math.floor(Math.random() * emptyindexes.length)];
+  cells[randomindex].textContent = currentPlayer;
+  ...
+}, 500);</code></pre>
+<p>После хода компьютера я снова проверяю победу и ничью, как после хода игрока, и возвращаю ход крестикам, выключив isComputerTurn.</p>
+
+<h4>Баги</h4>
+<p>Когда игра заработала, я стал её проверять и нашёл несколько багов. Некоторые я уже решил.</p>
+<p><strong>Решённый баг: новая игра начиналась с ноликов.</strong> Если игра заканчивалась победой крестиков, то есть последний ход делал игрок, переменная currentPlayer оставалась в неправильном состоянии, и следующая игра начиналась уже с нолика. Я исправил это: после победы и после ничьей я явно возвращаю currentPlayer в "x":</p>
+<pre><code>alert(`win player ${currentPlayer}`);
+for (const cell of cells) {
+  cell.textContent = "";
+}
+currentPlayer = "x";
+return;</code></pre>
+<p><strong>Решённый баг: ничья.</strong> Сначала игра не замечала, что поле заполнено и никто не выиграл, и просто зависала. Я добавил проверку на ничью, о которой написал выше.</p>
+
+  </div>
+</section>
 </main>
 <script src="script.js"></script>
 </body>
