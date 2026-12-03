@@ -207,21 +207,22 @@ for (const button of tabButtons) {
 }
 // ============theme=============
 function updateTheme() {
-  const ticTacToeSection = document.querySelector(".tic-tac-toe");
-  const detailsSection = document.querySelector(".project-details");
-  const ticTacToeDetails = document.querySelector('[data-content="tic-tac-toe__details"]');
+    const ticTacToeSection = document.querySelector(".tic-tac-toe");
+    const calculatorSection = document.querySelector(".calculator");
+    const detailsSection = document.querySelector(".project-details");
+    const ticTacToeDetails = document.querySelector('[data-content="tic-tac-toe__details"]');
 
-  const isGameOpen = !ticTacToeSection.classList.contains("hidden");
-  const isDetailsOpen =
-    !detailsSection.classList.contains("hidden") &&
-    !ticTacToeDetails.classList.contains("hidden");
+    const isGameOpen = !ticTacToeSection.classList.contains("hidden");
+    const isCalculatorOpen = !calculatorSection.classList.contains("hidden");
+    const isDetailsOpen = !detailsSection.classList.contains("hidden") && !ticTacToeDetails.classList.contains("hidden");
 
-  document.body.classList.toggle("theme-chalk", isGameOpen || isDetailsOpen);
+    document.body.classList.toggle("theme-chalk", isGameOpen || isDetailsOpen);
+    document.body.classList.toggle("theme-retro", isCalculatorOpen);
 }
-
 for (const button of headerButtons) {
-  button.addEventListener("click", updateTheme);
+button.addEventListener("click", updateTheme);
 }
+
 for (const button of tabButtons) {
-  button.addEventListener("click", updateTheme);
+button.addEventListener("click", updateTheme);
 }
